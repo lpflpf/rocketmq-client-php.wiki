@@ -3,7 +3,7 @@
 ```php
 class PullConsumer {
 	public function __construct()
-    public function setInstanceName($groupName)
+        public function setInstanceName($groupName)
 	public function setNamesrvDomain($nameserver)
 	public function setTopic($topic)
 	public function start()
