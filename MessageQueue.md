@@ -1,5 +1,7 @@
 ```php
 class RocketMQ::MessageQueue {
+   public function __construct($topic, $broker， $queueId){
+   }
    public function getTopic()
    public function setTopic($topic)
 
