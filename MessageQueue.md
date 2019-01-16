@@ -1,6 +1,12 @@
 ```php
 class RocketMQ::MessageQueue {
-   public function getMessageQueueOffset()
-   public function setMessageQueueOffset($offset)
-   public function pull($tag, $size = 32)
+   public function getTopic()
+   public function setTopic($topic)
+
+   public function getBrokerName()
+   public function setBrokerName($brokerName)
+
+   public function getQueueId()
+   public function setQueueId($queueId)
 }
+```
