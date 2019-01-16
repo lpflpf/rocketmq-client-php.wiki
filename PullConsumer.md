@@ -11,5 +11,10 @@ class PullConsumer {
          * @return array(RocketMQ::MessageQueue)
          */
 	public function getQueues()
+
+        public function setNamesrvAddr($namesrvAddr)
+        public function setGroup($group)
+        public function pull (MessageQueue mq, string subExpression, int offset, int maxNums)
+        
 }
 ```
