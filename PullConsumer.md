@@ -15,6 +15,8 @@ class PullConsumer {
         public function setNamesrvAddr($namesrvAddr)
         public function setGroup($group)
         public function pull (MessageQueue mq, string subExpression, int offset, int maxNums)
+        public function pullBlockIfNotFound (MessageQueue mq, string subExpression, int offset, int maxNums)
+
         
 }
 ```
