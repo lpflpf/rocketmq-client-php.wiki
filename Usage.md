@@ -2,7 +2,7 @@
    RocketMQ
 ## Class List
 
- - [Producer](./Producer).
+ - [Producer](./Producer)
  - [PullConsumer](./PullConsumer)
  - [PushConsumer](./PushConsumer)
  - [PullResult](./PullResult)
